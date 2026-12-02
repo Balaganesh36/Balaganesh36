@@ -44,7 +44,7 @@ I'm a final-year **B.Tech Information Technology student at PPG Institute of Tec
 
 ### Programming Languages
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,dart,js,ts" />
+<img src="https://skillicons.dev/icons?i=java,python,dart" />
 </p>
 
 ### Frameworks & Technologies
@@ -54,7 +54,7 @@ I'm a final-year **B.Tech Information Technology student at PPG Institute of Tec
 
 ### Tools & Platforms
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,firebase,postgres" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" />
 </p>
 
 ### AI / Machine Learning
